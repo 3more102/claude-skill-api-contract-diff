@@ -1,0 +1,29 @@
+{
+  "added_operations": 0,
+  "baseline_operations": 1,
+  "breaking_candidates": 2,
+  "candidate_operations": 1,
+  "compatibility_proven": false,
+  "findings": [
+    {
+      "code": "input_enum_narrowed_or_restricted",
+      "location": "parameter/query/sort",
+      "operation": "GET /items",
+      "severity": "breaking-candidate"
+    },
+    {
+      "code": "parameter_became_required",
+      "location": "parameter/query/sort",
+      "operation": "GET /items",
+      "severity": "breaking-candidate"
+    },
+    {
+      "code": "response_status_added",
+      "location": "responses/204",
+      "operation": "GET /items",
+      "severity": "review"
+    }
+  ],
+  "review_findings": 1,
+  "scope": "limited-inline-openapi-screening"
+}

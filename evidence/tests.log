@@ -1,0 +1,29 @@
+test_added_endpoint (test_diff.TestCLI.test_added_endpoint) ... ok
+test_bad_structure (test_diff.TestCLI.test_bad_structure) ... ok
+test_deterministic (test_diff.TestCLI.test_deterministic) ... ok
+test_duplicate_json (test_diff.TestCLI.test_duplicate_json) ... ok
+test_duplicate_parameter (test_diff.TestCLI.test_duplicate_parameter) ... ok
+test_identical (test_diff.TestCLI.test_identical) ... ok
+test_narrow_enum (test_diff.TestCLI.test_narrow_enum) ... ok
+test_nested_property_required (test_diff.TestCLI.test_nested_property_required) ... ok
+test_no_overwrite (test_diff.TestCLI.test_no_overwrite) ... ok
+test_no_raw_enum_values_in_report (test_diff.TestCLI.test_no_raw_enum_values_in_report) ... ok
+test_nonfinite (test_diff.TestCLI.test_nonfinite) ... ok
+test_output_enum_widening (test_diff.TestCLI.test_output_enum_widening) ... ok
+test_output_new (test_diff.TestCLI.test_output_new) ... ok
+test_output_required_property_removed (test_diff.TestCLI.test_output_required_property_removed) ... ok
+test_parameter_became_required (test_diff.TestCLI.test_parameter_became_required) ... ok
+test_parameter_override (test_diff.TestCLI.test_parameter_override) ... ok
+test_ref (test_diff.TestCLI.test_ref) ... ok
+test_removed_operation (test_diff.TestCLI.test_removed_operation) ... ok
+test_request_body_required (test_diff.TestCLI.test_request_body_required) ... ok
+test_required_parameter_added (test_diff.TestCLI.test_required_parameter_added) ... ok
+test_response_media_removed (test_diff.TestCLI.test_response_media_removed) ... ok
+test_response_status_removed (test_diff.TestCLI.test_response_status_removed) ... ok
+test_review_only (test_diff.TestCLI.test_review_only) ... ok
+test_skill_frontmatter (test_diff.TestCLI.test_skill_frontmatter) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 2.223s
+
+OK

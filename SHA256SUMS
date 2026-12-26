@@ -1,0 +1,8 @@
+f01572c17344ef394cf56e635cea0295ee2baaad6e11211c749c735e2c334398  ./.claude/skills/api-contract-diff/SKILL.md
+ed7dc37c2d58bc421a8929e9adf7c539dfbb436981f0d33fb9f5d184d7288494  ./.claude/skills/api-contract-diff/scripts/diff.py
+7981e292d33cc1e53dd10ef1c6e2a6fe95cb5d5cffc7c36400136ddd0ca251a1  ./README.md
+c20c02b28a9affb8cc36f5dc226a9455343841fe51120891ac8a966a5273362f  ./evidence/sample_report.json
+084af52c71d8401e7ae7eedf83e4328893319b948ee436d4d14a8c2452c1a54f  ./evidence/tests.log
+aee9cdb59c72503d2befdb794cdc0d983b8b887c0824b642f950b8040f8312d6  ./examples/baseline.json
+9918d108ac419354be599b332ad8c2f4fa8bc5a4e0ba06751dbaea4caee87a5b  ./examples/candidate.json
+f1f6500b334ba00d6d4ee922146185a7c16d86f34763205ba30067e15c5e3227  ./tests/test_diff.py
